@@ -24,3 +24,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# vshields: 本地密钥文件绝不入库
+oauth_credentials.txt
+token_secret.txt
+*.env
+.env.*
